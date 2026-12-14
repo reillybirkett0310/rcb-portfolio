@@ -134,6 +134,8 @@ section.paper { background: var(--paper); }
 .card:hover, .card:focus-visible { transform: translateY(-4px); box-shadow: 0 2px 4px rgba(43,43,43,.06), 0 18px 40px rgba(67,100,143,.18); outline: none; }
 .card.feature { grid-column: span 2; }
 .card.wide { grid-column: span 2; }
+.card.full { grid-column: 1 / -1; }
+.card.full .thumb { aspect-ratio: auto; height: 100%; min-height: 300px; }
 .card.wide .thumb { aspect-ratio: 16 / 7; }
 .card .thumb { aspect-ratio: 16 / 10; background: var(--sky); display: grid; place-items: center; overflow: hidden; }
 .card.feature .thumb { aspect-ratio: auto; height: 100%; min-height: 300px; }
